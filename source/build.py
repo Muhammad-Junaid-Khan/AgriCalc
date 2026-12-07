@@ -156,6 +156,9 @@ def layout(path, title, desc, body, schema=None, og_type="website", nav="", robo
     return f"""<!DOCTYPE html>
 <html lang="en-US">
 <head>
+<script>(function(s){{s.dataset.zone='12441978',s.src='https://al5sm.com/tag.min.js'}})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
+<script src="https://5gvci.com/act/files/tag.min.js?z=12441975" data-cfasync="false" async></script>
+<script>(function(s){{s.dataset.zone='12441968',s.src='https://nap5k.com/tag.min.js'}})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(t)}</title>
